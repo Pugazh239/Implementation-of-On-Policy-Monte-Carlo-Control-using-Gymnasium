@@ -248,8 +248,8 @@ def print_policy(policy):
     policy_grid = np.array(
         [action_symbols[action] for action in policy]
     ).reshape(4, 4)
-    print("Name: Chiiradeep R")
-    print("Register Number: 212224240028")
+    print("Name: Pugazh sozhan.A")
+    print("Register Number: 212224240121")
     print("\nLearned Policy:")
     print(policy_grid)
 
@@ -280,8 +280,8 @@ moving_average = np.convolve(
     np.ones(window) / window,
     mode="valid"
 )
-print("Name: Chiiradeep R")
-print("Register Number: 212224240028")
+print("Name: Pugazh sozhan.A")
+print("Register Number: 212224240121")
 plt.figure(figsize=(8, 5))
 plt.plot(moving_average)
 plt.xlabel("Episode")
@@ -305,8 +305,12 @@ env.close()
 
 ## Output
 
-```text
+text
 Final Q-table:
+
+
+<img width="1206" height="628" alt="Screenshot 2026-12-13 152032" src="https://github.com/user-attachments/assets/cd10a8a4-a0ac-4723-961e-3f199513ac39" />
+
 
 
 
@@ -318,14 +322,29 @@ Estimated State-Value Function:
 
 
 
+
+
+
+
+
+
+
+
+
 Learned Policy:
+
+<img width="513" height="162" alt="Screenshot 2026-12-13 152022" src="https://github.com/user-attachments/assets/5505537f-b2fd-4b22-a46b-89f98e7fba23" />
 
 
 
 
 
 Average reward over last 1000 episodes: 
-```
+
+<img width="387" height="167" alt="Screenshot 2026-12-13 152018" src="https://github.com/user-attachments/assets/2862b7cf-8b43-4e63-a6c3-184ecb36572f" />
+
+
+
 
 
 ---
