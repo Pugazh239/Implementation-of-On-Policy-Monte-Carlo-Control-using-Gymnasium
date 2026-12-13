@@ -1,4 +1,11 @@
 # Implementation-of-On-Policy-Monte-Carlo-Control-using-Gymnasium
+
+
+Name:Pugazh sozhan.A
+
+Reg .no:212224240121
+
+
 ---
 
 ## Aim
@@ -316,6 +323,10 @@ Final Q-table:
 
 Estimated State-Value Function:
 
+<img width="412" height="367" alt="Screenshot 2026-12-13 152730" src="https://github.com/user-attachments/assets/7ea8d0ff-7e20-4489-8a6e-59ed267327ad" />
+
+
+
 
 
 
@@ -350,11 +361,19 @@ Average reward over last 1000 episodes:
 ---
 
 ## Result
-```text
+The On-Policy Monte Carlo Control algorithm was successfully implemented using the Gymnasium FrozenLake-v1 environment.
+
+When the number of training episodes was increased from 20,000 to 30,000, the agent showed improved learning performance:
+
+The average reward over the last 1000 episodes increased from 0.039 to 0.071.
+
+The learning curve exhibited higher and more frequent reward peaks.
+
+The learned Q-values and state-value estimates improved, resulting in a better policy for navigating the FrozenLake environment despite the stochastic nature of the slippery surface.
 
 
 
-```
+
 ---
 
 ## Inference
